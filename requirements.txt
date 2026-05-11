@@ -1,0 +1,27 @@
+# Core web framework
+Django==4.2.3
+djangorestframework==3.14.0
+django-filter==23.2
+django-property-filter==1.1.2
+
+# Database connectors
+# mysqlclient was present in the original Django virtual environment.
+mysqlclient==2.2.0
+# mysql-connector-python is used by the standalone scraper/NER scripts via mysql.connector.
+mysql-connector-python>=8.0.0
+
+# NLP / NER
+spacy>=3.5,<3.8
+python-Levenshtein>=0.21.0
+
+# Web scraping and HTTP requests
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+urllib3>=1.26.0
+
+# Compatibility / runtime helpers
+asgiref==3.7.2
+sqlparse==0.4.4
+pytz==2023.3
+tzdata==2023.3
+backports.zoneinfo==0.2.1; python_version < "3.9"
